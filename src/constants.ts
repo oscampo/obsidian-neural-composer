@@ -355,14 +355,14 @@ export const DEFAULT_CHAT_MODELS: readonly ChatModel[] = [
   {
     providerType: 'gemini',
     providerId: PROVIDER_TYPES_INFO.gemini.defaultProviderId,
-    id: 'gemini-2.0-flash',
-    model: 'gemini-2.0-flash',
+    id: 'gemini-3.6-flash',
+    model: 'gemini-3.6-flash',
   },
   {
     providerType: 'gemini',
     providerId: PROVIDER_TYPES_INFO.gemini.defaultProviderId,
-    id: 'gemini-2.0-flash-lite',
-    model: 'gemini-2.0-flash-lite',
+    id: 'gemini-3.1-flash-lite',
+    model: 'gemini-3.1-flash-lite',
   },
   {
     providerType: 'deepseek',
